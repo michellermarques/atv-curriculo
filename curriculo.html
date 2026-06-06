@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Currículo – Michelle Marques</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --bg: #f5f1ec;
+      --card: #ffffff;
+      --accent: #b5451b;
+      --text: #1a1a1a;
+      --muted: #6b6b6b;
+      --line: #d9d0c7;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: var(--bg);
+      font-family: 'DM Sans', sans-serif;
+      color: var(--text);
+      padding: 40px 20px;
+    }
+
+    .page {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border-top: 6px solid var(--accent);
+      padding: 50px 55px;
+      box-shadow: 0 4px 30px rgba(0,0,0,0.08);
+    }
+
+    /* HEADER */
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 36px;
+    }
+
+    .header-left h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.2rem;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      line-height: 1.1;
+    }
+
+    .header-left .subtitle {
+      margin-top: 6px;
+      font-size: 0.9rem;
+      color: var(--accent);
+      font-weight: 500;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    .header-right {
+      text-align: right;
+      font-size: 0.82rem;
+      color: var(--muted);
+      line-height: 1.8;
+    }
+
+    /* SECTION */
+    section {
+      margin-bottom: 32px;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-title::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--line);
+    }
+
+    /* ITEM */
+    .item {
+      margin-bottom: 18px;
+    }
+
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 4px;
+    }
+
+    .item-title {
+      font-weight: 500;
+      font-size: 0.97rem;
+    }
+
+    .item-place {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .item-date {
+      font-size: 0.78rem;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .item-desc {
+      margin-top: 5px;
+      font-size: 0.84rem;
+      color: var(--muted);
+      line-height: 1.6;
+      font-weight: 300;
+    }
+
+    /* CURSOS – grid */
+    .cursos-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .curso-item {
+      background: var(--bg);
+      border-left: 3px solid var(--accent);
+      padding: 9px 12px;
+      font-size: 0.83rem;
+    }
+
+    .curso-item strong {
+      display: block;
+      font-weight: 500;
+      color: var(--text);
+    }
+
+    .curso-item span {
+      color: var(--muted);
+      font-size: 0.78rem;
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <!-- CABEÇALHO -->
+  <div class="header">
+    <div class="header-left">
+      <h1>Michelle Marques</h1>
+      <p class="subtitle">Ciência da Computação · 22 anos</p>
+    </div>
+    <div class="header-right">
+      Rua das Acácias, 142, Apto 31<br/>
+      Vila Madalena – São Paulo, SP<br/>
+      michelle.marques@email.com<br/>
+      (11) 98765-4321
+    </div>
+  </div>
+
+  <!-- FORMAÇÃO -->
+  <section>
+    <h2 class="section-title">Formação</h2>
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">Bacharelado em Ciência da Computação</span>
+        <span class="item-date">2020 – 2024</span>
+      </div>
+      <div class="item-place">Universidade Estadual de São Paulo (UESP)</div>
+      <p class="item-desc">Ênfase em Engenharia de Software e Inteligência Artificial. TCC sobre modelos de classificação para detecção de fraudes financeiras.</p>
+    </div>
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">Ensino Médio Técnico em Informática</span>
+        <span class="item-date">2017 – 2019</span>
+      </div>
+      <div class="item-place">ETEC Prof. Horácio Augusto da Silveira</div>
+    </div>
+  </section>
+
+  <!-- HISTÓRICO PROFISSIONAL -->
+  <section>
+    <h2 class="section-title">Histórico Profissional</h2>
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">Desenvolvedora Full Stack Júnior</span>
+        <span class="item-date">Mar 2024 – Atual</span>
+      </div>
+      <div class="item-place">Nexora Tech – São Paulo, SP</div>
+      <p class="item-desc">Desenvolvimento de funcionalidades em React e Node.js para plataforma SaaS B2B. Participação em code reviews e escrita de testes automatizados com Jest.</p>
+    </div>
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">Estagiária de Desenvolvimento</span>
+        <span class="item-date">Jan 2023 – Fev 2024</span>
+      </div>
+      <div class="item-place">Softline Sistemas – São Paulo, SP</div>
+      <p class="item-desc">Suporte no desenvolvimento de APIs REST em Python/Django, criação de relatórios e manutenção de banco de dados PostgreSQL.</p>
+    </div>
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">Monitora de Algoritmos e Programação</span>
+        <span class="item-date">Ago 2021 – Dez 2022</span>
+      </div>
+      <div class="item-place">UESP – Departamento de Computação</div>
+      <p class="item-desc">Auxílio a alunos do 1º ano nas disciplinas de Lógica de Programação e Estruturas de Dados.</p>
+    </div>
+  </section>
+
+  <!-- CURSOS -->
+  <section>
+    <h2 class="section-title">Cursos &amp; Certificações</h2>
+    <div class="cursos-grid">
+      <div class="curso-item">
+        <strong>React + Next.js Completo</strong>
+        <span>Udemy · 2024 · 40h</span>
+      </div>
+      <div class="curso-item">
+        <strong>AWS Cloud Practitioner</strong>
+        <span>Amazon Web Services · 2023</span>
+      </div>
+      <div class="curso-item">
+        <strong>Machine Learning com Python</strong>
+        <span>Coursera – Stanford · 2023 · 60h</span>
+      </div>
+      <div class="curso-item">
+        <strong>Inglês Avançado (C1)</strong>
+        <span>CNA Idiomas · 2019 – 2022</span>
+      </div>
+    </div>
+  </section>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,147 @@
+:root {
+  --bg: #f5f1ec;
+  --card: #ffffff;
+  --accent: #b5451b;
+  --text: #1a1a1a;
+  --muted: #6b6b6b;
+  --line: #d9d0c7;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: var(--bg);
+  font-family: 'DM Sans', sans-serif;
+  color: var(--text);
+  padding: 40px 20px;
+}
+
+.page {
+  max-width: 780px;
+  margin: 0 auto;
+  background: var(--card);
+  border-top: 6px solid var(--accent);
+  padding: 50px 55px;
+  box-shadow: 0 4px 30px rgba(0,0,0,0.08);
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding-bottom: 28px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 36px;
+}
+
+.header-left h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  line-height: 1.1;
+}
+
+.header-left .subtitle {
+  margin-top: 6px;
+  font-size: 0.9rem;
+  color: var(--accent);
+  font-weight: 500;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.header-right {
+  text-align: right;
+  font-size: 0.82rem;
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+/* SECTION */
+section {
+  margin-bottom: 32px;
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.section-title::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--line);
+}
+
+/* ITEM */
+.item {
+  margin-bottom: 18px;
+}
+
+.item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.item-title {
+  font-weight: 500;
+  font-size: 0.97rem;
+}
+
+.item-place {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.item-date {
+  font-size: 0.78rem;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.item-desc {
+  margin-top: 5px;
+  font-size: 0.84rem;
+  color: var(--muted);
+  line-height: 1.6;
+  font-weight: 300;
+}
+
+/* CURSOS – grid */
+.cursos-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.curso-item {
+  background: var(--bg);
+  border-left: 3px solid var(--accent);
+  padding: 9px 12px;
+  font-size: 0.83rem;
+}
+
+.curso-item strong {
+  display: block;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.curso-item span {
+  color: var(--muted);
+  font-size: 0.78rem;
+}
